@@ -18,3 +18,4 @@ Los checks y el progreso se guardan en el almacenamiento local del navegador de 
 
 ## Privacidad
 No se envían datos a un servidor. El progreso se almacena localmente en el navegador. La fuente tipográfica puede cargarse desde Google Fonts cuando haya conexión; el resto funciona sin conexión después de la primera carga.
+Actualización de publicación LOCK IN.
