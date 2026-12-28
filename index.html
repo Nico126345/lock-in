@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#080808">
+<meta name="description" content="LOCK IN — tu rutina, tu constancia.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="stylesheet" href="styles.css">
+<title>LOCK IN</title>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="LOCK IN inicio"><span class="brand-mark">L</span><span>LOCK IN</span></a>
+  <span class="week-label" id="weekLabel">TU SEMANA</span>
+</header>
+<main>
+  <section class="hero">
+    <div class="eyebrow">CONSTRUYE EL HÁBITO</div>
+    <h1>Un día a la vez.</h1>
+    <p>Tu progreso no necesita ser perfecto. Solo constante.</p>
+    <div class="progress-panel">
+      <div class="progress-top"><span>PROGRESO SEMANAL</span><strong id="progressText">0%</strong></div>
+      <div class="progress-track"><div id="progressBar"></div></div>
+      <div class="progress-bottom"><span id="completedText">0 de 7 días completados</span><span id="streakText">VAMOS 💪</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-heading"><div><div class="eyebrow">PLAN PERSONAL</div><h2>Tu semana</h2></div><button class="text-button" id="todayBtn">HOY ↗</button></div>
+    <div class="week-grid" id="weekGrid"></div>
+  </section>
+
+  <section class="section routine-section">
+    <div class="section-heading"><div><div class="eyebrow" id="dayEyebrow">TU PLAN</div><h2 id="dayTitle">Lunes</h2></div><span class="tag" id="dayTag">FUERZA A</span></div>
+    <p class="routine-note" id="dayNote"></p>
+    <div id="exerciseList" class="exercise-list"></div>
+    <div class="completion-row"><span id="dayProgress">0 / 4 completados</span><button class="primary-button" id="completeDayBtn">Completar día</button></div>
+  </section>
+
+  <section class="section">
+    <div class="section-heading"><div><div class="eyebrow">ANTES Y DESPUÉS</div><h2>Guía rápida</h2></div></div>
+    <details class="guide"><summary>Calentamiento · 5–8 min</summary><div class="guide-body">Camina en tu sitio, mueve suavemente hombros y brazos, haz círculos pequeños con los tobillos y marcha elevando un poco las rodillas. Empieza despacio y aumenta el ritmo gradualmente.</div></details>
+    <details class="guide"><summary>Vuelta a la calma · 5 min</summary><div class="guide-body">Camina lento hasta recuperar la respiración. Estira suavemente piernas, pantorrillas, brazos y espalda sin rebotes ni dolor. Respira con calma.</div></details>
+    <details class="guide"><summary>Consejos para entrenar</summary><div class="guide-body">Prioriza la técnica. Descansa entre series y toma agua. Si algo duele, detente. No necesitas acabar agotado: aumenta la dificultad poco a poco y pide a un adulto que supervise los primeros intentos.</div></details>
+  </section>
+
+  <section class="section">
+    <div class="section-heading"><div><div class="eyebrow">HÁBITOS QUE SUMAN</div><h2>Cuida tu energía</h2></div></div>
+    <div class="habit-grid">
+      <article class="habit"><span class="habit-icon">◷</span><h3>Duerme bien</h3><p>Intenta dormir entre 8 y 10 horas cada noche.</p></article>
+      <article class="habit"><span class="habit-icon">＋</span><h3>Come suficiente</h3><p>Disfruta comidas variadas y regulares. No hace falta contar calorías.</p></article>
+      <article class="habit"><span class="habit-icon">水</span><h3>Hidrátate</h3><p>Bebe agua durante el día y cuando tengas sed al entrenar.</p></article>
+    </div>
+  </section>
+  <footer>LOCK IN <span>·</span> CONSTANCIA SOBRE PERFECCIÓN</footer>
+</main>
+<nav class="bottom-nav"><a class="active" href="#weekGrid">SEMANA</a><a href="#exerciseList">RUTINA</a><a href="#habit-grid" onclick="document.querySelector('.habit-grid').scrollIntoView({behavior:'smooth'});return false">HÁBITOS</a></nav>
+<script src="app.js"></script>
+</body>
+</html>
